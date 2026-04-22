@@ -341,8 +341,8 @@ SETTINGS_REASONING = {
         "component": "radio",
     },
     "lang": {
-        "name": "Language",
-        "value": "en",
+        "name": "Chinese",
+        "value": "zh",
         "choices": [(lang, code) for code, lang in SUPPORTED_LANGUAGE_MAP.items()],
         "component": "dropdown",
     },

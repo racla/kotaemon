@@ -24,7 +24,7 @@ dependencies = [
     "pluggy>=1.5.0,<2",
     "python-decouple>=3.8,<4",
     "SQLAlchemy>=2.0.29,<3",
-    "sqlmodel>=0.0.16,<0.1",
+    "sqlmodel==0.0.24",
     "tiktoken>=0.6.0,<1",
     "gradio>=4.31.0,<5",
     "gradiologin",
